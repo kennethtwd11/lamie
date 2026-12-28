@@ -1,0 +1,55 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+---
+
+<SiteLayout
+  title={'Contact | Lammie design'}
+  description={'Contact met Lammie design in Holten: bel 06-24288301, mail lammiedesign@gmail.com of maak een afspraak voor het atelier aan de Industriestraat 14.'}
+  searchDescription={'Contactpagina van Lammie design uit Holten: telefoonnummer, e-mailadres, adres van het atelier (op afspraak), Instagram, LinkedIn, een kaart met routelink. Subpagina van het ontwerp voor lammiedesign.nl in bruin, goud en crème.'}
+  currentPage={'contact'}
+>
+  <main>
+
+  <section class="pagina-kop pagina-kop--beeld" aria-labelledby="kop">
+    <div class="wrap">
+      <div>
+        <p class="kruimels"><a href="index.html">Home</a><span aria-hidden="true">›</span>Contact</p>
+        <span class="eyebrow">Contact</span>
+        <h1 id="kop">Een schilderij, een servies of een opdracht?</h1>
+        <p class="intro">Bel of mail voor een afspraak in het atelier in Holten. Een eerste gesprek is vrijblijvend.</p>
+        <ul class="contact-lijst">
+          <li>Telefoon: <a href="tel:+31624288301">06-24288301</a></li>
+          <li>E-mail: <a href="mailto:lammiedesign@gmail.com">lammiedesign@gmail.com</a></li>
+          <li>Atelier (op afspraak): Industriestraat 14, 7451 BB Holten</li>
+          <li>Instagram: <a href="https://www.instagram.com/lammie_design/" rel="noopener">lammie_design</a></li>
+          <li>LinkedIn: <a href="https://www.linkedin.com/in/lammie-van-wieringen-lammie-design/" rel="noopener">Lammie van Wieringen</a></li>
+        </ul>
+        <div class="knoppen">
+          <a class="knop" href="tel:+31624288301">Bel 06-24288301</a>
+          <a class="knop knop--licht" href="mailto:lammiedesign@gmail.com">Stuur een e-mail</a>
+        </div>
+      </div>
+      <figure class="hero-beeld" style="margin:0">
+        <img src="img/lammie-eekhoorn.jpg" alt="Lammie lacht tussen herfstbloemen, voor een groot beeld van een eekhoorn" width="1200" height="1207" fetchpriority="high">
+      </figure>
+    </div>
+  </section>
+
+  <section class="sectie sectie--wit" aria-labelledby="atelier-kop">
+    <div class="wrap" style="max-width: 760px">
+      <div>
+        <span class="eyebrow">Langskomen</span>
+        <h2 id="atelier-kop">Het atelier in Holten</h2>
+        <div class="plattegrond">
+          <a href="https://www.google.com/maps/search/?api=1&query=Industriestraat+14+7451+BB+Holten" rel="noopener">
+            <img src="img/kaart-holten.png" alt="Kaart van Holten met de Industriestraat gemarkeerd" width="700" height="331" loading="lazy">
+          </a>
+          <p><strong>Industriestraat 14, 7451 BB Holten</strong><br><a href="https://www.google.com/maps/search/?api=1&query=Industriestraat+14+7451+BB+Holten" rel="noopener">Route plannen in Google Maps</a></p>
+        </div>
+        <p class="notitie">Kaart als afbeelding van de huidige site. In de bouw vervangen door de Google Maps-kaart (alleen laden na akkoord op cookies). Instagram en LinkedIn zijn akkoord (klant, 2026-12-22); van LinkedIn gaf de klant alleen de naam; de URL komt uit een zoekopdracht (er bestaan twee profielen), door Paul bevestigd op 2026-12-23.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+</SiteLayout>
