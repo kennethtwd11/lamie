@@ -1,5 +1,9 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://lamie-storm.1wp.site',
+  output: 'static',
+  // Preserve the original .html URLs so existing navigation and links continue to work.
+  build: {
+    format: 'file',
+  },
 });
